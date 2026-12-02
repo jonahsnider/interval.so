@@ -86,7 +86,7 @@
 		"@opennextjs/cloudflare": "1.20.19",
 		"@types/node": "26.6.11",
 		"cf": "1.0.0-rc.7",
-		"wrangler": "4.169.1"
+		"wrangler": "4.170.0"
 	},
 	"portless": {
 		"name": "interval.so",
