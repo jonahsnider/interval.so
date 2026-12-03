@@ -199,8 +199,8 @@ importers:
         specifier: ^7.0.2001
         version: 7.0.2009
       portless:
-        specifier: 0.18.1
-        version: 0.18.1
+        specifier: 0.19.0
+        version: 0.19.0
       railway:
         specifier: 3.20.3
         version: 3.20.3
@@ -5749,8 +5749,8 @@ packages:
     resolution: {integrity: sha512-Nc3IT5yHzflTfbjgqWcCPpo7DaKy4FnpB0l/zCAW0Tc7jxAiuqSxHasntB3D7887LSrA93kDJ9IXovxJYxyLCA==}
     engines: {node: '>=4'}
 
-  portless@0.18.1:
-    resolution: {integrity: sha512-3gfeicAvS5kwFUbZrsZpt1oU1MUBvfiy2S0MT/n8mwWEp/ZjQsWI0mC353GEi/q8JUVgdx7lBGDzCcMI9O1MXg==}
+  portless@0.19.0:
+    resolution: {integrity: sha512-jZA0QywbnspCb6oer17k1HGKUfzT35eWnSSWvBD7bpO9d4UQkJZ6rnjzHrmocFGC/pdi5rn4rdzPjXeDoT9Jig==}
     engines: {node: '>=24'}
     os: [darwin, linux, win32]
     hasBin: true
@@ -11620,7 +11620,7 @@ snapshots:
 
   pluralize@8.0.0: {}
 
-  portless@0.18.1: {}
+  portless@0.19.0: {}
 
   postcss-import@15.1.0(postcss@8.5.34):
     dependencies:
