@@ -271,8 +271,8 @@ importers:
         specifier: 1.0.0-rc.6
         version: 1.0.0-rc.6(@opentelemetry/api@1.10.0)(@types/pg@8.23.1)(zod@4.6.7)
       posthog-node:
-        specifier: 6.4.0
-        version: 6.4.0(@opentelemetry/api@1.10.0)(rxjs@7.8.2)
+        specifier: 6.4.1
+        version: 6.4.1(@opentelemetry/api@1.10.0)(rxjs@7.8.2)
       reflect-metadata:
         specifier: 0.2.2
         version: 0.2.2
@@ -5913,8 +5913,8 @@ packages:
       rxjs:
         optional: true
 
-  posthog-node@6.4.0:
-    resolution: {integrity: sha512-X0GuRBHoUW6RNY+6yYFXUj+oX0iyy5VZN3a+ZwJScHOqzgmYcG0uq4ja5fcwyvdGINuiTGa0CJu+qW1bV8CLLQ==}
+  posthog-node@6.4.1:
+    resolution: {integrity: sha512-WPC9BI4nfQJy4dvK8cYBibt8dggXuqUY0Khs1HIQfDfw3V0cJ33ixdOGExJTYcAHEKihu9xZQCZb5Nm+LY88OA==}
     engines: {node: ^20.20.0 || >=22.22.0}
     peerDependencies:
       '@opentelemetry/api': ^1.2.0
@@ -11806,7 +11806,7 @@ snapshots:
       '@opentelemetry/api': 1.10.0
       rxjs: 7.8.2
 
-  posthog-node@6.4.0(@opentelemetry/api@1.10.0)(rxjs@7.8.2):
+  posthog-node@6.4.1(@opentelemetry/api@1.10.0)(rxjs@7.8.2):
     dependencies:
       '@posthog/core': 1.70.0
     optionalDependencies:
