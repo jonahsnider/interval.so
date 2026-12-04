@@ -271,8 +271,8 @@ importers:
         specifier: 1.0.0-rc.6
         version: 1.0.0-rc.6(@opentelemetry/api@1.10.0)(@types/pg@8.23.1)(zod@4.6.7)
       posthog-node:
-        specifier: 6.4.1
-        version: 6.4.1(@opentelemetry/api@1.10.0)(rxjs@7.8.2)
+        specifier: 6.4.2
+        version: 6.4.2(@opentelemetry/api@1.10.0)(rxjs@7.8.2)
       reflect-metadata:
         specifier: 0.2.2
         version: 0.2.2
@@ -2785,8 +2785,8 @@ packages:
   '@posthog/core@1.69.0':
     resolution: {integrity: sha512-Dbzuba/INtfyXTaPFsNeVcXjZM2WWjwFmqNobOwuIEEp9HGMy/dEsxJB37r4rvlu0F4gBbYlTft2nWFcjK/cHQ==}
 
-  '@posthog/core@1.70.0':
-    resolution: {integrity: sha512-WA3e+gq2+HTGkNAZIFVsk377JBUaUYXRbk/im31OJPzftRaiTCAj8LRNCml/pNBCfbssocwJ5+t+pP6HbqSb8Q==}
+  '@posthog/core@1.71.0':
+    resolution: {integrity: sha512-20H1K2bKWl6Lzr81NizPhTxkJEQRMfJHsh277iYSQFK2cjHlholXkyWMSPL/ltiu7jKkDssa6GS2R0F4SPDOBQ==}
 
   '@posthog/next@0.11.1':
     resolution: {integrity: sha512-eRGeG2Z2WD2+BzS174zJT9l+CWnXZE1fz1n1gA3dHxDFC0ZkRHHWgeyFyZfd5c6n8zs9tNPZ44q3VXUQaxy8IA==}
@@ -5913,8 +5913,8 @@ packages:
       rxjs:
         optional: true
 
-  posthog-node@6.4.1:
-    resolution: {integrity: sha512-WPC9BI4nfQJy4dvK8cYBibt8dggXuqUY0Khs1HIQfDfw3V0cJ33ixdOGExJTYcAHEKihu9xZQCZb5Nm+LY88OA==}
+  posthog-node@6.4.2:
+    resolution: {integrity: sha512-2aYiqvMDlP49D34qZBSVIv0PaEywFFjm3VIeuAs9t75XpaPz28vmS/y3KriHSFRA0FeKC7SDYPAiNyde+TehQQ==}
     engines: {node: ^20.20.0 || >=22.22.0}
     peerDependencies:
       '@opentelemetry/api': ^1.2.0
@@ -8965,7 +8965,7 @@ snapshots:
     dependencies:
       '@posthog/types': 1.425.1
 
-  '@posthog/core@1.70.0':
+  '@posthog/core@1.71.0':
     dependencies:
       '@posthog/types': 1.428.1
 
@@ -11806,9 +11806,9 @@ snapshots:
       '@opentelemetry/api': 1.10.0
       rxjs: 7.8.2
 
-  posthog-node@6.4.1(@opentelemetry/api@1.10.0)(rxjs@7.8.2):
+  posthog-node@6.4.2(@opentelemetry/api@1.10.0)(rxjs@7.8.2):
     dependencies:
-      '@posthog/core': 1.70.0
+      '@posthog/core': 1.71.0
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
       rxjs: 7.8.2
