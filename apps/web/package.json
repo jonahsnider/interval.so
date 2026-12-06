@@ -16,7 +16,7 @@
 	"dependencies": {
 		"@better-auth/passkey": "1.7.29",
 		"@heroicons/react": "2.2.0",
-		"@hookform/resolvers": "7.0.10",
+		"@hookform/resolvers": "7.0.12",
 		"@interval.so/api": "workspace:*",
 		"@jonahsnider/util": "13.0.0",
 		"@posthog/next": "1.1.0",
