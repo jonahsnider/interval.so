@@ -14,7 +14,7 @@
 		"test": "node --test tests/*.test.ts"
 	},
 	"dependencies": {
-		"@better-auth/passkey": "1.7.29",
+		"@better-auth/passkey": "1.7.30",
 		"@heroicons/react": "2.2.0",
 		"@hookform/resolvers": "7.0.12",
 		"@interval.so/api": "workspace:*",
@@ -48,7 +48,7 @@
 		"@types/react-dom": "19.3.0",
 		"@vercel/functions": "3.12.1",
 		"autoprefixer": "10.7.1",
-		"better-auth": "1.7.29",
+		"better-auth": "1.7.30",
 		"chrono-node": "2.10.3",
 		"class-variance-authority": "0.7.1",
 		"clsx": "2.1.1",
