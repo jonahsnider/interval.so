@@ -85,7 +85,7 @@
 	"devDependencies": {
 		"@opennextjs/cloudflare": "1.20.20",
 		"@types/node": "26.6.11",
-		"cf": "1.0.0-rc.8",
+		"cf": "1.0.0-rc.9",
 		"wrangler": "4.171.1"
 	},
 	"portless": {

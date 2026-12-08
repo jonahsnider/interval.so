@@ -534,8 +534,8 @@ importers:
         specifier: 26.6.11
         version: 26.6.11
       cf:
-        specifier: 1.0.0-rc.8
-        version: 1.0.0-rc.8(@types/node@26.6.11)
+        specifier: 1.0.0-rc.9
+        version: 1.0.0-rc.9(@types/node@26.6.11)
       wrangler:
         specifier: 4.171.1
         version: 4.171.1(@types/node@26.6.11)
@@ -4456,8 +4456,8 @@ packages:
     resolution: {integrity: sha512-52UPzAJDZgxaNsYK4kvmov1kVaAfPc+OU2j0OSUZWbdWMuJd7Axi94XWSfSuafMd7K9avhsEnU6W6rXJdAd+Ug==}
     engines: {node: '>=18'}
 
-  cf@1.0.0-rc.8:
-    resolution: {integrity: sha512-6oUUCjrWMPZrw6PCxVq6RpSCQSjkwoifwiCLiJTzoD3G4rVwdRXOphy185h3pQvlHeOLig9+hO2REZON/VCFhA==}
+  cf@1.0.0-rc.9:
+    resolution: {integrity: sha512-IyCW2ezB2h0irwhRc8KRBj/c6JSYyjgnTdVisgJwi9P8kzLMyG03u7Paft45+3cloxrjGOJeAfT/YH9N+7rMgQ==}
     engines: {node: ^22.23.0 || ^24.22.0 || ^26.12.0}
     hasBin: true
 
@@ -10520,7 +10520,7 @@ snapshots:
 
   case-anything@3.1.7: {}
 
-  cf@1.0.0-rc.8(@types/node@26.6.11):
+  cf@1.0.0-rc.9(@types/node@26.6.11):
     dependencies:
       '@cloudflare/build-output-utils': 1.0.0-rc.9
       '@cloudflare/config': 1.0.0-rc.8
