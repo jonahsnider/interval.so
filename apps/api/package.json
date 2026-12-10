@@ -46,7 +46,7 @@
 		"@sentry/node": "11.25.0",
 		"@sentry/profiling-node": "11.25.0",
 		"@simplewebauthn/server": "14.2.0",
-		"@trpc/server": "11.36.8",
+		"@trpc/server": "11.36.9",
 		"@vinejs/vine": "4.4.0",
 		"better-auth": "1.7.30",
 		"convert": "8.2.1",
