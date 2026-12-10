@@ -399,7 +399,7 @@ importers:
         version: 1.4.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@sentry/nextjs':
         specifier: ^11.0.0
-        version: 11.24.0(@cloudflare/workers-types@5.20261207.1)(next@16.5.1(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(wrangler@4.172.0(@types/node@26.6.11))
+        version: 11.24.0(@cloudflare/workers-types@5.20261207.1)(next@16.5.1(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(wrangler@4.172.1(@types/node@26.6.11))
       '@simplewebauthn/browser':
         specifier: 14.2.0
         version: 14.2.0
@@ -529,7 +529,7 @@ importers:
     devDependencies:
       '@opennextjs/cloudflare':
         specifier: 1.20.20
-        version: 1.20.20(next@16.5.1(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@10.2.2)(wrangler@4.172.0(@types/node@26.6.11))
+        version: 1.20.20(next@16.5.1(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@10.2.2)(wrangler@4.172.1(@types/node@26.6.11))
       '@types/node':
         specifier: 26.6.11
         version: 26.6.11
@@ -537,8 +537,8 @@ importers:
         specifier: 1.0.0
         version: 1.0.0(@types/node@26.6.11)
       wrangler:
-        specifier: 4.172.0
-        version: 4.172.0(@types/node@26.6.11)
+        specifier: 4.172.1
+        version: 4.172.1(@types/node@26.6.11)
 
 packages:
 
@@ -5470,6 +5470,15 @@ packages:
       kerberos:
         optional: true
 
+  miniflare@5.20261207.1:
+    resolution: {integrity: sha512-GnsYrwst8LwY15YjhY5T0+v/cZeLeSwXqlzqjbjluFjhIhuSFnFggaTEb5xBUX5Oa5zd2GZORSOiro114WRXkA==}
+    engines: {node: '>=22.12.0'}
+    peerDependencies:
+      kerberos: ^2.0.0
+    peerDependenciesMeta:
+      kerberos:
+        optional: true
+
   minimatch@10.2.6:
     resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
     engines: {node: 18 || 20 || >=22}
@@ -6632,8 +6641,8 @@ packages:
     engines: {node: '>=16'}
     hasBin: true
 
-  wrangler@4.172.0:
-    resolution: {integrity: sha512-H6eeAv+fcnzttejkg9Lovm7HyObVH8YDhrDCfFt1zzHHT7tqRMAER1MyV8uqRnTauCpuYuYG4vY1d4i58ongNA==}
+  wrangler@4.172.1:
+    resolution: {integrity: sha512-SbuDOa55HmlQp1f4WhAMYeswaQUcpdonZ7k1QxduwtP6HV/pve56VqodAiPAkbHEVqV9/ZWZbJI1ZN8CEGdWaQ==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -8202,7 +8211,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@opennextjs/cloudflare@1.20.20(next@16.5.1(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@10.2.2)(wrangler@4.172.0(@types/node@26.6.11))':
+  '@opennextjs/cloudflare@1.20.20(next@16.5.1(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@10.2.2)(wrangler@4.172.1(@types/node@26.6.11))':
     dependencies:
       '@ast-grep/napi': 0.45.3
       '@dotenvx/dotenvx': 2.38.2
@@ -8216,7 +8225,7 @@ snapshots:
       next: 16.5.1(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       resolve.exports: 2.0.4
       ts-tqdm: 0.8.6
-      wrangler: 4.172.0(@types/node@26.6.11)
+      wrangler: 4.172.1(@types/node@26.6.11)
       yargs: 18.2.0
     transitivePeerDependencies:
       - diff
@@ -9583,7 +9592,7 @@ snapshots:
     optionalDependencies:
       rollup: 4.65.1
 
-  '@sentry/cloudflare@11.24.0(@cloudflare/workers-types@5.20261207.1)(rollup@4.65.1)(wrangler@4.172.0(@types/node@26.6.11))':
+  '@sentry/cloudflare@11.24.0(@cloudflare/workers-types@5.20261207.1)(rollup@4.65.1)(wrangler@4.172.1(@types/node@26.6.11))':
     dependencies:
       '@opentelemetry/api': 1.10.0
       '@sentry/bundler-plugins': 11.24.0(rollup@4.65.1)
@@ -9594,7 +9603,7 @@ snapshots:
       magic-string: 0.30.21
     optionalDependencies:
       '@cloudflare/workers-types': 5.20261207.1
-      wrangler: 4.172.0(@types/node@26.6.11)
+      wrangler: 4.172.1(@types/node@26.6.11)
     transitivePeerDependencies:
       - rollup
       - webpack
@@ -9611,13 +9620,13 @@ snapshots:
     dependencies:
       '@sentry/core': 11.24.0
 
-  '@sentry/nextjs@11.24.0(@cloudflare/workers-types@5.20261207.1)(next@16.5.1(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(wrangler@4.172.0(@types/node@26.6.11))':
+  '@sentry/nextjs@11.24.0(@cloudflare/workers-types@5.20261207.1)(next@16.5.1(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(wrangler@4.172.1(@types/node@26.6.11))':
     dependencies:
       '@opentelemetry/api': 1.10.0
       '@rollup/plugin-commonjs': 28.0.1(rollup@4.65.1)
       '@sentry/browser-utils': 11.24.0
       '@sentry/bundler-plugins': 11.24.0(rollup@4.65.1)
-      '@sentry/cloudflare': 11.24.0(@cloudflare/workers-types@5.20261207.1)(rollup@4.65.1)(wrangler@4.172.0(@types/node@26.6.11))
+      '@sentry/cloudflare': 11.24.0(@cloudflare/workers-types@5.20261207.1)(rollup@4.65.1)(wrangler@4.172.1(@types/node@26.6.11))
       '@sentry/conventions': 0.37.0
       '@sentry/core': 11.24.0
       '@sentry/node': 11.24.0(rollup@4.65.1)
@@ -11322,6 +11331,22 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
+  miniflare@5.20261207.1(@types/node@26.6.11):
+    dependencies:
+      '@cloudflare/workers-types': 5.20261207.1
+      '@cspotcode/source-map-support': 0.8.1
+      '@types/ws': 8.5.10
+      sharp: 0.35.5(@types/node@26.6.11)
+      undici: 7.30.2
+      workerd: 1.20261207.1
+      ws: 8.23.1
+      youch: 4.1.0-beta.10
+      zod: 4.6.6
+    transitivePeerDependencies:
+      - '@types/node'
+      - bufferutil
+      - utf-8-validate
+
   minimatch@10.2.6:
     dependencies:
       brace-expansion: 5.0.12
@@ -12541,7 +12566,7 @@ snapshots:
       '@cloudflare/workerd-linux-arm64': 1.20261207.1
       '@cloudflare/workerd-windows-64': 1.20261207.1
 
-  wrangler@4.172.0(@types/node@26.6.11):
+  wrangler@4.172.1(@types/node@26.6.11):
     dependencies:
       '@cloudflare/kv-asset-handler': 0.5.1
       '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261207.1)
@@ -12552,7 +12577,7 @@ snapshots:
       cloudflare: 5.2.0
       devtools-protocol: 0.0.1182435
       esbuild: 0.28.2
-      miniflare: 5.20261207.0(@types/node@26.6.11)
+      miniflare: 5.20261207.1(@types/node@26.6.11)
       path-to-regexp: 6.3.0
       undici: 7.30.2
       unenv: 2.0.0-rc.24
