@@ -342,7 +342,7 @@ importers:
         version: 13.0.0
       '@posthog/next':
         specifier: 1.1.1
-        version: 1.1.1(@opentelemetry/api@1.10.0)(@types/react@19.3.3)(@vercel/functions@3.12.2(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1))(next@16.5.1(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)
+        version: 1.1.1(@opentelemetry/api@1.10.0)(@types/react@19.3.3)(@vercel/functions@3.12.3(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1))(next@16.5.1(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)
       '@radix-ui/react-alert-dialog':
         specifier: 1.2.4
         version: 1.2.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -422,8 +422,8 @@ importers:
         specifier: 19.3.0
         version: 19.3.0(@types/react@19.3.3)
       '@vercel/functions':
-        specifier: 3.12.2
-        version: 3.12.2(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1)
+        specifier: 3.12.3
+        version: 3.12.3(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1)
       autoprefixer:
         specifier: 10.7.1
         version: 10.7.1(postcss@8.5.34)
@@ -4216,8 +4216,8 @@ packages:
     resolution: {integrity: sha512-g7i9LUiBddzrXTi26DzMMbqcFGsKT++2f4ju+JjCVdpMFzVQz/K2eoossmvq0Ca7KryE4hpHcSAE2vY8fWct5Q==}
     engines: {node: '>= 18'}
 
-  '@vercel/functions@3.12.2':
-    resolution: {integrity: sha512-EW6Q6aHVwrZt5bdxAuuGObNnOzU6x+4bJ1rMcTnXVZgbnkqYpKOjXCA4AR2yyz3T0t0HBCVf0nCUnBdRX2kuWw==}
+  '@vercel/functions@3.12.3':
+    resolution: {integrity: sha512-+Q1UhjXCws+1tAUas/2272FlV67Lkpc//EZN/COUHEqT632ks0rBOad9RpNLPigEIh9+20QTHbXYL0V4cYteUw==}
     engines: {node: '>= 20'}
     peerDependencies:
       '@aws-sdk/credential-provider-web-identity': '*'
@@ -4228,8 +4228,8 @@ packages:
       ws:
         optional: true
 
-  '@vercel/oidc@5.0.2':
-    resolution: {integrity: sha512-ZCwJ923DzaGq+j5B0LB1cTacQ+kCp9q6QbHkEeRvaDmrYKSBHouzHTEzwjEajpfB/+hw9qKSAD4cQUBTBzSbaw==}
+  '@vercel/oidc@5.1.0':
+    resolution: {integrity: sha512-u7jSyOM33gBbBtkEqJ5zt3Nwgzb9g1tupcHiWCYO4D9UugJKS/H6y2xnZoeWJAS5kWMXy6cwOJlfi0bvTgwLtA==}
     engines: {node: '>= 20'}
 
   '@vinejs/compiler@4.2.0':
@@ -8924,7 +8924,7 @@ snapshots:
     dependencies:
       '@posthog/types': 1.428.1
 
-  '@posthog/next@1.1.1(@opentelemetry/api@1.10.0)(@types/react@19.3.3)(@vercel/functions@3.12.2(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1))(next@16.5.1(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)':
+  '@posthog/next@1.1.1(@opentelemetry/api@1.10.0)(@types/react@19.3.3)(@vercel/functions@3.12.3(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1))(next@16.5.1(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)':
     dependencies:
       '@posthog/browser-common': 0.16.0
       '@posthog/core': 1.72.0
@@ -8937,7 +8937,7 @@ snapshots:
       server-only: 0.0.1
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
-      '@vercel/functions': 3.12.2(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1)
+      '@vercel/functions': 3.12.3(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1)
     transitivePeerDependencies:
       - '@react-email/render'
       - '@types/react'
@@ -10333,14 +10333,14 @@ snapshots:
     dependencies:
       execa: 5.1.1
 
-  '@vercel/functions@3.12.2(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1)':
+  '@vercel/functions@3.12.3(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1)':
     dependencies:
-      '@vercel/oidc': 5.0.2
+      '@vercel/oidc': 5.1.0
     optionalDependencies:
       '@aws-sdk/credential-provider-web-identity': 3.972.88
       ws: 8.23.1
 
-  '@vercel/oidc@5.0.2':
+  '@vercel/oidc@5.1.0':
     dependencies:
       '@vercel/cli-config': 0.5.0
       '@vercel/cli-exec': 1.1.0
