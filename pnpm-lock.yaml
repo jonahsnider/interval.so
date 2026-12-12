@@ -202,8 +202,8 @@ importers:
         specifier: 0.19.0
         version: 0.19.0
       railway:
-        specifier: 3.21.0
-        version: 3.21.0
+        specifier: 3.22.0
+        version: 3.22.0
       turbo:
         specifier: 2.11.14
         version: 2.11.14
@@ -6020,8 +6020,8 @@ packages:
   quick-format-unescaped@4.0.4:
     resolution: {integrity: sha512-tYC1Q1hgyRuHgloV/YXs2w15unPVh8qfu/qCTfhTYamaw7fyhumKa2yGpdSo87vY32rIclj+4fWYQXUMs9EHvg==}
 
-  railway@3.21.0:
-    resolution: {integrity: sha512-4ZSV7ve/ccw/RS9QPKs8npGwfbKogA+SrKx3DWBNqEM65VvUU53lSM8ciI5jkNDOTibp1+z+JcX4ukkPqCDxTw==}
+  railway@3.22.0:
+    resolution: {integrity: sha512-mKZBhtvr68B7lAhuRyP/PSOc1WfYk+I5RPB+4TU0rKsMyRgaQrGcJ0uotycTfzc7UgQrLfpyCeWUGi460HdnQg==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -11930,7 +11930,7 @@ snapshots:
 
   quick-format-unescaped@4.0.4: {}
 
-  railway@3.21.0:
+  railway@3.22.0:
     dependencies:
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.14.2)
       graphql: 16.14.2
