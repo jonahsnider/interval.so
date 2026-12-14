@@ -521,8 +521,8 @@ importers:
         specifier: 7.0.2
         version: 7.0.2
       use-mutative:
-        specifier: 2.0.1
-        version: 2.0.1(@types/react@19.3.3)(mutative@2.0.2)(react@19.3.1)
+        specifier: 2.0.2
+        version: 2.0.2(@types/react@19.3.3)(mutative@2.0.2)(react@19.3.1)
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -6626,8 +6626,8 @@ packages:
       '@types/react':
         optional: true
 
-  use-mutative@2.0.1:
-    resolution: {integrity: sha512-DTZuiJWo8wv0Fj714VrhBkcHvOlYw5515hUjqmYzTyXB/Dp5lX7U43z3Epg+6O832i9qIVfrckmbZwdZLuX7CA==}
+  use-mutative@2.0.2:
+    resolution: {integrity: sha512-BGjX8aQUluX2dkawCxQiXeUxUihgeHLz35TngqPbRjMjwyKDeAQB0TtWVRX4Al/eMn3hVTD4CIUk+/aFUWpCbw==}
     peerDependencies:
       '@types/react': ^16.8 || ^17.0 || ^18.0 || ^19.0
       mutative: ^2.0.2
@@ -12593,7 +12593,7 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.3
 
-  use-mutative@2.0.1(@types/react@19.3.3)(mutative@2.0.2)(react@19.3.1):
+  use-mutative@2.0.2(@types/react@19.3.3)(mutative@2.0.2)(react@19.3.1):
     dependencies:
       '@types/react': 19.3.3
       mutative: 2.0.2
