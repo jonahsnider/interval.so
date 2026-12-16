@@ -45,7 +45,7 @@
 		"@rlanz/sentry": "^0.3.3",
 		"@sentry/node": "11.27.0",
 		"@sentry/profiling-node": "11.27.0",
-		"@simplewebauthn/server": "14.2.0",
+		"@simplewebauthn/server": "14.2.1",
 		"@trpc/server": "11.36.15",
 		"@vinejs/vine": "4.4.0",
 		"better-auth": "1.7.30",
