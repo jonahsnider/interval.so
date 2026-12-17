@@ -20,7 +20,7 @@
 		"oxlint-tsgolint": "^7.0.2001",
 		"portless": "0.19.0",
 		"railway": "3.23.1",
-		"turbo": "2.11.15"
+		"turbo": "2.11.16"
 	},
 	"devEngines": {
 		"runtime": {
