@@ -333,7 +333,7 @@ importers:
         version: 2.2.0(react@19.3.1)
       '@hookform/resolvers':
         specifier: 7.0.22
-        version: 7.0.22(@standard-schema/spec@1.1.0)(@vinejs/vine@4.4.0)(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)
+        version: 7.0.22(@standard-schema/spec@1.1.0)(@vinejs/vine@4.4.0)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)
       '@interval.so/api':
         specifier: workspace:*
         version: link:../api
@@ -488,8 +488,8 @@ importers:
         specifier: 6.1.7
         version: 6.1.7(@types/react@19.3.4)(react@19.3.1)
       react-hook-form:
-        specifier: 7.93.0
-        version: 7.93.0(@types/react@19.3.4)(react@19.3.1)
+        specifier: 7.94.0
+        version: 7.94.0(@types/react@19.3.4)(react@19.3.1)
       recharts:
         specifier: ^2.15.4
         version: 2.15.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -6059,8 +6059,8 @@ packages:
       '@types/react':
         optional: true
 
-  react-hook-form@7.93.0:
-    resolution: {integrity: sha512-2SOCGeOwo6l9e9ztFj43WaqfxHYmum0hPtESqbfLxMJVdcDtHk6SU0Jp5ErBDNYilCO6hRJeMu79cqZuMQAhsA==}
+  react-hook-form@7.94.0:
+    resolution: {integrity: sha512-ebG11u+E3Lu652Gvm5aoX6UjUnbXttjXfdUWMPYnrw8qzEnYHvicgruSyX0ITOxhKABm6Mzaswbe568ZUzDvEA==}
     engines: {node: '>=18.0.0'}
     peerDependencies:
       '@types/react': '*'
@@ -7920,10 +7920,10 @@ snapshots:
 
   '@hexagon/base64@1.1.28': {}
 
-  '@hookform/resolvers@7.0.22(@standard-schema/spec@1.1.0)(@vinejs/vine@4.4.0)(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)':
+  '@hookform/resolvers@7.0.22(@standard-schema/spec@1.1.0)(@vinejs/vine@4.4.0)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)':
     dependencies:
       '@standard-schema/utils': 0.3.0
-      react-hook-form: 7.93.0(@types/react@19.3.4)(react@19.3.1)
+      react-hook-form: 7.94.0(@types/react@19.3.4)(react@19.3.1)
     optionalDependencies:
       '@standard-schema/spec': 1.1.0
       '@vinejs/vine': 4.4.0
@@ -11945,7 +11945,7 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.4
 
-  react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1):
+  react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1):
     dependencies:
       react: 19.3.1
     optionalDependencies:
