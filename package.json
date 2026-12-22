@@ -15,7 +15,7 @@
 		"type-check": "turbo run type-check"
 	},
 	"devDependencies": {
-		"oxfmt": "0.83.0",
+		"oxfmt": "0.84.0",
 		"oxlint": "1.98.0",
 		"oxlint-tsgolint": "^7.0.2001",
 		"portless": "0.19.0",
