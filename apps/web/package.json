@@ -46,7 +46,7 @@
 		"@trpc/tanstack-react-query": "11.37.2",
 		"@types/react": "19.3.4",
 		"@types/react-dom": "19.3.0",
-		"@vercel/functions": "4.0.6",
+		"@vercel/functions": "4.0.7",
 		"autoprefixer": "10.7.1",
 		"better-auth": "1.7.31",
 		"chrono-node": "2.10.3",
