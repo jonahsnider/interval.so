@@ -332,8 +332,8 @@ importers:
         specifier: 2.2.0
         version: 2.2.0(react@19.3.1)
       '@hookform/resolvers':
-        specifier: 7.0.27
-        version: 7.0.27(@standard-schema/spec@1.1.0)(@vinejs/vine@4.4.0)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)
+        specifier: 7.0.29
+        version: 7.0.29(@standard-schema/spec@1.1.0)(@vinejs/vine@4.4.0)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)
       '@interval.so/api':
         specifier: workspace:*
         version: link:../api
@@ -1451,8 +1451,8 @@ packages:
   '@hexagon/base64@1.1.28':
     resolution: {integrity: sha512-lhqDEAvWixy3bZ+UOYbPwUbBkwBq5C1LAJ/xPC8Oi+lL54oyakv/npbA0aU2hgCsx/1NUd4IBvV03+aUBWxerw==}
 
-  '@hookform/resolvers@7.0.27':
-    resolution: {integrity: sha512-fV2NXz0RsNiW+VaIXvG+TKW5aK9WQeWu4m8OIlmJU/H4DVEm9cIrVYWf7wuw116LmL28IAvjbL2q9WkNbNH0xw==}
+  '@hookform/resolvers@7.0.29':
+    resolution: {integrity: sha512-KEN4TeWiDHMLP/cQpMFgzV5RtR2zbzanbhQJufNsB9Dmp/RlgfEt4Jr6y/T+TpZniV3ovsScsEBzOzhI0VIH7w==}
     peerDependencies:
       '@standard-schema/spec': ^1.0.0
       '@vinejs/vine': ^2.0.0 || ^3.0.0 || ^4.0.0
@@ -1460,7 +1460,7 @@ packages:
       ajv-errors: ^3.0.0
       ajv-formats: ^2.1.1 || ^3.0.0
       arktype: ^2.0.0 || ^3.0.0
-      ata-validator: ^1.23.0
+      ata-validator: ^1.23.0 || ^2.0.0-0
       class-transformer: '>=0.4.0'
       class-validator: '>=0.12.0'
       computed-types: ^1.0.0
@@ -7822,7 +7822,7 @@ snapshots:
 
   '@hexagon/base64@1.1.28': {}
 
-  '@hookform/resolvers@7.0.27(@standard-schema/spec@1.1.0)(@vinejs/vine@4.4.0)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)':
+  '@hookform/resolvers@7.0.29(@standard-schema/spec@1.1.0)(@vinejs/vine@4.4.0)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)':
     dependencies:
       '@standard-schema/utils': 0.3.0
       react-hook-form: 7.94.0(@types/react@19.3.4)(react@19.3.1)
