@@ -455,8 +455,8 @@ importers:
         specifier: 15.0.3
         version: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       mutative:
-        specifier: 2.0.2
-        version: 2.0.2
+        specifier: 2.1.0
+        version: 2.1.0
       next:
         specifier: 16.5.3
         version: 16.5.3(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -522,7 +522,7 @@ importers:
         version: 7.1.2
       use-mutative:
         specifier: 2.0.2
-        version: 2.0.2(@types/react@19.3.4)(mutative@2.0.2)(react@19.3.1)
+        version: 2.0.2(@types/react@19.3.4)(mutative@2.1.0)(react@19.3.1)
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -5508,8 +5508,8 @@ packages:
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
 
-  mutative@2.0.2:
-    resolution: {integrity: sha512-9mlCkp5FQ6eZ5LuKWVEgcrfhcm5P13jqPebLimb2OKGoziBOUzes8D3spqZ4WIOugAv9ZQMDNwh0LBueVGoYEg==}
+  mutative@2.1.0:
+    resolution: {integrity: sha512-UKVpB5C7k4J0GBKl95VJAzgUpsjyLu/9N1v0e2flF6TKjDswQOJY2bIW5NAMxrb5x338wMYsixYblbQFy83zew==}
     engines: {node: '>=14.0'}
 
   mz@2.7.0:
@@ -11320,7 +11320,7 @@ snapshots:
 
   ms@2.1.3: {}
 
-  mutative@2.0.2: {}
+  mutative@2.1.0: {}
 
   mz@2.7.0:
     dependencies:
@@ -12421,10 +12421,10 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.4
 
-  use-mutative@2.0.2(@types/react@19.3.4)(mutative@2.0.2)(react@19.3.1):
+  use-mutative@2.0.2(@types/react@19.3.4)(mutative@2.1.0)(react@19.3.1):
     dependencies:
       '@types/react': 19.3.4
-      mutative: 2.0.2
+      mutative: 2.1.0
       react: 19.3.1
 
   use-sidecar@1.1.3(@types/react@19.3.4)(react@19.3.1):
