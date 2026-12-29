@@ -25,26 +25,20 @@ export function getAllowedRoleModifications(
 	actor: Pick<TeamManagerSchema, 'role'>,
 	target: Pick<TeamManagerSchema, 'role'>,
 ): TeamManagerRole[] {
-	return (
-		match({
-			mine: actor.role,
-			theirs: target.role,
-		})
-			// Owner can't modify themself since they're a special case
-			.with({ mine: 'owner', theirs: 'owner' }, (): TeamManagerRole[] => [])
-			.with({ mine: 'owner', theirs: P.union('admin', 'editor') }, (): TeamManagerRole[] => [
-				'owner',
-				'admin',
-				'editor',
-			])
+	return match({
+		mine: actor.role,
+		theirs: target.role,
+	})
+		// Owner can't modify themself since they're a special case
+		.with({ mine: 'owner', theirs: 'owner' }, (): TeamManagerRole[] => [])
+		.with({ mine: 'owner', theirs: P.union('admin', 'editor') }, (): TeamManagerRole[] => ['owner', 'admin', 'editor'])
 
-			// Editors can't modify anyone
-			.with({ mine: 'editor', theirs: P.any }, (): TeamManagerRole[] => [])
+		// Editors can't modify anyone
+		.with({ mine: 'editor', theirs: P.any }, (): TeamManagerRole[] => [])
 
-			// Admins can modify editors to stay as editors
-			.with({ mine: 'admin', theirs: 'editor' }, (): TeamManagerRole[] => ['editor'])
-			// Admins can't modify owners or other admins
-			.with({ mine: 'admin', theirs: P.union('owner', 'admin') }, (): TeamManagerRole[] => [])
-			.exhaustive()
-	);
+		// Admins can modify editors to stay as editors
+		.with({ mine: 'admin', theirs: 'editor' }, (): TeamManagerRole[] => ['editor'])
+		// Admins can't modify owners or other admins
+		.with({ mine: 'admin', theirs: P.union('owner', 'admin') }, (): TeamManagerRole[] => [])
+		.exhaustive();
 }
