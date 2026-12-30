@@ -271,8 +271,8 @@ importers:
         specifier: 1.0.0-rc.6
         version: 1.0.0-rc.6(@cloudflare/workers-types@5.20261207.1)(@opentelemetry/api@1.10.0)(@types/pg@8.23.1)(zod@4.6.7)
       posthog-node:
-        specifier: 6.13.5
-        version: 6.13.5(@opentelemetry/api@1.10.0)(rxjs@7.8.2)
+        specifier: 6.13.6
+        version: 6.13.6(@opentelemetry/api@1.10.0)(rxjs@7.8.2)
       reflect-metadata:
         specifier: 0.2.2
         version: 0.2.2
@@ -2758,6 +2758,9 @@ packages:
 
   '@posthog/core@1.74.4':
     resolution: {integrity: sha512-RNwXYXJgw1+64cVI6OHKQXiG1qNTaLVjLRn4/6Ip9lcWdbfcuAJ5xAqrIh6ldYyYBDWNQlecPM7NNHtEtoyCdQ==}
+
+  '@posthog/core@1.74.7':
+    resolution: {integrity: sha512-rmhKJcp0V7R0spxxhWLjsqiE1iaCxrGfiaOZUgEb9unPd1hjPlFE9Fo4dQajSxFrYYiKjjyHiNZOwG38QZiQwA==}
 
   '@posthog/next@1.4.0':
     resolution: {integrity: sha512-jmdxQnUPj3mnHW6hAMKOcEi8oZhCzfyXMzFPyRIbqBGr/e9gXfNj4K1FKRUoYlphcYFJ8um1M/cCnyfAMEzrpQ==}
@@ -5884,8 +5887,8 @@ packages:
       react:
         optional: true
 
-  posthog-node@6.13.5:
-    resolution: {integrity: sha512-wb8SLgs8wsRqWTh54F8HSce87xPDq9yw89ieMsjR69gNW9ABE8TYbD8QKvO8poNNxWlQwFHK+sjElk6x9XpJNA==}
+  posthog-node@6.13.6:
+    resolution: {integrity: sha512-42T7Wwco6VAgy8eW4jFroMQNJN2e8DD+oLIirPYivgAh9mez7LRdyalW0A6CTssPAv/8d51PErI3nsmuf1qeyg==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
       '@opentelemetry/api': ^1.2.0
@@ -8899,6 +8902,10 @@ snapshots:
     dependencies:
       '@posthog/types': 1.430.2
 
+  '@posthog/core@1.74.7':
+    dependencies:
+      '@posthog/types': 1.430.2
+
   '@posthog/next@1.4.0(@opentelemetry/api@1.10.0)(@types/react@19.3.4)(@vercel/functions@4.0.8(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1))(next@16.5.3(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)':
     dependencies:
       '@posthog/browser-common': 0.16.18
@@ -8906,7 +8913,7 @@ snapshots:
       '@posthog/react': 1.11.3(@types/react@19.3.4)(posthog-js@1.467.12(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
       next: 16.5.3(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       posthog-js: 1.467.12(@types/react@19.3.4)(react@19.3.1)
-      posthog-node: 6.13.5(@opentelemetry/api@1.10.0)(rxjs@7.8.2)
+      posthog-node: 6.13.6(@opentelemetry/api@1.10.0)(rxjs@7.8.2)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       server-only: 0.0.1
@@ -11708,9 +11715,9 @@ snapshots:
     transitivePeerDependencies:
       - preact-render-to-string
 
-  posthog-node@6.13.5(@opentelemetry/api@1.10.0)(rxjs@7.8.2):
+  posthog-node@6.13.6(@opentelemetry/api@1.10.0)(rxjs@7.8.2):
     dependencies:
-      '@posthog/core': 1.74.4
+      '@posthog/core': 1.74.7
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
       rxjs: 7.8.2
