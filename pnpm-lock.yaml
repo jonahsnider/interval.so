@@ -271,8 +271,8 @@ importers:
         specifier: 1.0.0-rc.6
         version: 1.0.0-rc.6(@cloudflare/workers-types@5.20261207.1)(@opentelemetry/api@1.10.0)(@types/pg@8.23.1)(zod@4.6.7)
       posthog-node:
-        specifier: 6.14.1
-        version: 6.14.1(@opentelemetry/api@1.10.0)(rxjs@7.8.2)
+        specifier: 6.15.0
+        version: 6.15.0(@opentelemetry/api@1.10.0)(rxjs@7.8.2)
       reflect-metadata:
         specifier: 0.2.2
         version: 0.2.2
@@ -2755,9 +2755,6 @@ packages:
 
   '@posthog/browser-common@0.17.0':
     resolution: {integrity: sha512-vQgRGAIY9MrG7dwcWgUYb9ifa7/m2Ko/BKuNns0iDc7eDAgYhKwIcM0vUfGSa+vGTePmF/Qki8DKUAQkx325ww==}
-
-  '@posthog/core@1.74.9':
-    resolution: {integrity: sha512-MHAstsYhYJDsxaJcllIucMouC4Ral9aixowUVoV8qX8xIQaqAYc/9PXxYNUoudcsonPdr+SVgZEjVixoRfVfzA==}
 
   '@posthog/core@1.75.0':
     resolution: {integrity: sha512-bzw4kgaUHmWqNvnJ01YD/mhxh+O75+D0uau+qV/0VoDFDD/RzUNDra2sHOqePqwuf/d/i5n1JEoaYZ6VtIBN3w==}
@@ -5887,21 +5884,6 @@ packages:
       react:
         optional: true
 
-  posthog-node@6.14.1:
-    resolution: {integrity: sha512-9VGCU8dPeWTI8exRPqEdCa5Hn+1PoNgi9enoo2+RJDKIdNWRBJxs+REYIAhOy28WZlIC31U2Cy/+969KMcBRSg==}
-    engines: {node: '>=22.22.0'}
-    peerDependencies:
-      '@opentelemetry/api': ^1.2.0
-      '@react-email/render': ^2.1.0
-      rxjs: ^7.0.0
-    peerDependenciesMeta:
-      '@opentelemetry/api':
-        optional: true
-      '@react-email/render':
-        optional: true
-      rxjs:
-        optional: true
-
   posthog-node@6.15.0:
     resolution: {integrity: sha512-l2yM3ZWUfTvmh1ElgDYzIpiHqsyPSuy/LJJd9u2K/dIMNJ1+hzdfOkFtUFNSP1IclQItan34TFe1juiaxUPWbA==}
     engines: {node: '>=22.22.0'}
@@ -8913,10 +8895,6 @@ snapshots:
     transitivePeerDependencies:
       - preact-render-to-string
 
-  '@posthog/core@1.74.9':
-    dependencies:
-      '@posthog/types': 1.430.2
-
   '@posthog/core@1.75.0':
     dependencies:
       '@posthog/types': 1.430.2
@@ -11729,13 +11707,6 @@ snapshots:
       react: 19.3.1
     transitivePeerDependencies:
       - preact-render-to-string
-
-  posthog-node@6.14.1(@opentelemetry/api@1.10.0)(rxjs@7.8.2):
-    dependencies:
-      '@posthog/core': 1.74.9
-    optionalDependencies:
-      '@opentelemetry/api': 1.10.0
-      rxjs: 7.8.2
 
   posthog-node@6.15.0(@opentelemetry/api@1.10.0)(rxjs@7.8.2):
     dependencies:
