@@ -342,7 +342,7 @@ importers:
         version: 13.0.0
       '@posthog/next':
         specifier: 1.5.1
-        version: 1.5.1(@opentelemetry/api@1.10.0)(@types/react@19.3.4)(@vercel/functions@4.0.9(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1))(next@16.5.3(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)
+        version: 1.5.1(@opentelemetry/api@1.10.0)(@types/react@19.3.4)(@vercel/functions@4.0.10(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1))(next@16.5.3(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)
       '@radix-ui/react-alert-dialog':
         specifier: 1.2.8
         version: 1.2.8(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -422,8 +422,8 @@ importers:
         specifier: 19.3.0
         version: 19.3.0(@types/react@19.3.4)
       '@vercel/functions':
-        specifier: 4.0.9
-        version: 4.0.9(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1)
+        specifier: 4.0.10
+        version: 4.0.10(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1)
       autoprefixer:
         specifier: 10.7.1
         version: 10.7.1(postcss@8.5.35)
@@ -4268,15 +4268,15 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@vercel/cli-config@0.6.5':
-    resolution: {integrity: sha512-GS0Mln18EqcFyjwAJwIG7CE82KdPciv14o8Pp0n0PABBJUEpOrYhA7epVo2i6nIYM5kTnNmxga6gVQgNiXrUGQ==}
+  '@vercel/cli-config@0.6.6':
+    resolution: {integrity: sha512-0EThHc5czDZUj0b4Bs4x3kKFjYwFVhn+F8Una27b34AZAkRnUiS46+d6/gfqjXQuUUoiLqXKitVEVtbHeNtubg==}
 
   '@vercel/cli-exec@2.0.4':
     resolution: {integrity: sha512-Fxduw9HQo3egHqXGwLKhHLFJDFpAyAqaCRVMo8X5iCqgeMvX6YUYVhXz9pelvGlnFi/izO0x8Bh8NyvBt3/qDw==}
     engines: {node: '>= 22'}
 
-  '@vercel/functions@4.0.9':
-    resolution: {integrity: sha512-aZLsMzQkDYRDUT7Q0PEDWn0rU4V3mE4QjgwpsJjiqKHsv36KBl1IeUYzjFZ1N4XYS6lhVOTLnSFb92MgqDNeEg==}
+  '@vercel/functions@4.0.10':
+    resolution: {integrity: sha512-0KAVSXQTh1E0DtqMsiZg6Zq4q8GpRhtw/UJJvVbTIT2OuoFJ3tYWR0tKJh9EuZ4++uaJZOLHgr7o9iiGeJeznQ==}
     engines: {node: '>= 22'}
     peerDependencies:
       '@aws-sdk/credential-provider-web-identity': '*'
@@ -4287,8 +4287,8 @@ packages:
       ws:
         optional: true
 
-  '@vercel/oidc@6.0.9':
-    resolution: {integrity: sha512-WbU6r7cwL5ZV75lRgZnUzNyF3tsFdBdWQ6+Hr/AMwEzElwEurwSJxEGPsxj4ANWsl+Qj8ag2f5Fhs65onN9NVw==}
+  '@vercel/oidc@6.0.10':
+    resolution: {integrity: sha512-WaxtP1mzQ02U7ltq3U/8HGZw7Aj4rfw/ecgLK5OD8oUv0qzqCYEs8aLWjSR75TO6vlFSQ92zGp4IB8KF3DsIBA==}
     engines: {node: '>= 22'}
 
   '@vinejs/compiler@4.2.0':
@@ -8921,7 +8921,7 @@ snapshots:
     dependencies:
       '@posthog/types': 1.430.2
 
-  '@posthog/next@1.5.1(@opentelemetry/api@1.10.0)(@types/react@19.3.4)(@vercel/functions@4.0.9(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1))(next@16.5.3(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)':
+  '@posthog/next@1.5.1(@opentelemetry/api@1.10.0)(@types/react@19.3.4)(@vercel/functions@4.0.10(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1))(next@16.5.3(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)':
     dependencies:
       '@posthog/browser-common': 0.17.0
       '@posthog/core': 1.75.0
@@ -8934,7 +8934,7 @@ snapshots:
       server-only: 0.0.1
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
-      '@vercel/functions': 4.0.9(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1)
+      '@vercel/functions': 4.0.10(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1)
     transitivePeerDependencies:
       - '@react-email/render'
       - '@types/react'
@@ -10366,7 +10366,7 @@ snapshots:
   '@typescript/typescript-win32-x64@7.1.2':
     optional: true
 
-  '@vercel/cli-config@0.6.5':
+  '@vercel/cli-config@0.6.6':
     dependencies:
       xdg-app-paths: 5.1.0
       zod: 4.6.7
@@ -10375,16 +10375,16 @@ snapshots:
     dependencies:
       execa: 5.1.1
 
-  '@vercel/functions@4.0.9(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1)':
+  '@vercel/functions@4.0.10(@aws-sdk/credential-provider-web-identity@3.972.88)(ws@8.23.1)':
     dependencies:
-      '@vercel/oidc': 6.0.9
+      '@vercel/oidc': 6.0.10
     optionalDependencies:
       '@aws-sdk/credential-provider-web-identity': 3.972.88
       ws: 8.23.1
 
-  '@vercel/oidc@6.0.9':
+  '@vercel/oidc@6.0.10':
     dependencies:
-      '@vercel/cli-config': 0.6.5
+      '@vercel/cli-config': 0.6.6
       '@vercel/cli-exec': 2.0.4
 
   '@vinejs/compiler@4.2.0': {}
