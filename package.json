@@ -20,7 +20,7 @@
 		"portless": "0.19.0",
 		"railway": "3.26.0",
 		"tsrs": "^7.1.0",
-		"turbo": "2.11.18"
+		"turbo": "2.11.19"
 	},
 	"devEngines": {
 		"runtime": {
